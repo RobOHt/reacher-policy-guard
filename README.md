@@ -47,7 +47,7 @@ Runs live in the browser and in CI (`npm test`), comparing the unpatched single-
 
 ## How it was tested
 
-- **Unit, integration & 32-case eval suite:** `npm test` (Vitest) — 17 test suites asserting orphan-stub rejection, exact character offsets, rewrite invariants, all 10 Target Collab validators, all 3 Python script fixes, OpenAPI index integrity (473 operations), and 32/32 eval pass rate.
+- **Unit, integration & 32-case eval suite:** `npm test` (Vitest) — 17 tests across 4 describe suites asserting orphan-stub rejection, exact character offsets, rewrite invariants, all 10 Target Collab validators, all 3 Python script fixes, OpenAPI index integrity (473 operations), and 32/32 eval pass rate.
 - **Strict TypeScript production build & CI deploy:** `npm run build` (`tsc -b && vite build`) verified cleanly and deployed automatically via GitHub Actions to GitHub Pages.
 - **Live-URL end-to-end browser UAT:** Driven against `https://roboht.github.io/reacher-policy-guard/` across all 4 tabs, interactive preset switches, brief hook approve/reject/theme toggles, Target Collab live edits, 473-op OpenAPI filtering, and the 32-case eval harness. Screenshots are stored in [`docs/uat/`](docs/uat/).
 
